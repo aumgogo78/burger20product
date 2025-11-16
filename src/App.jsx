@@ -14,8 +14,8 @@ const App = () => {
         </div>
         <div className='grid grid-cols-4'>
           {burger.map((burger) => (
-            <div className='flex justify-center mt-8' key={burger.id}>
-              <Burger img={burger.img} name={burger.name} desc={burger.desc} price={burger.price} />
+            <div className='flex justify-center mt-8'>
+              <Burger key={burger.id} {...burger} />
             </div>
           ))}
         </div>
